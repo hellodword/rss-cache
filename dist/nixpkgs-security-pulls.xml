@@ -1,4 +1,240 @@
-<?xml version="1.0" encoding="UTF-8"?><rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0"><channel><title>NixOS/nixpkgs All Pull Requests - 1.severity: security</title><link>https://github.com/NixOS/nixpkgs/pulls</link><atom:link href="http://127.0.0.1:1200/github/pull/NixOS/nixpkgs/all/1.severity:%20security" rel="self" type="application/rss+xml"></atom:link><description>NixOS/nixpkgs All Pull Requests - 1.severity: security - Powered by RSSHub</description><generator>RSSHub</generator><webMaster>contact@rsshub.app (RSSHub)</webMaster><language>en</language><lastBuildDate>Fri, 04 Dec 2026 06:52:23 GMT</lastBuildDate><ttl>5</ttl><item><title>[Backport release-26.11] python312Packages.coconut: 3.2.0 -&gt; 3.3.1</title><description>&lt;p&gt;Bot-based backport to &lt;code&gt;release-26.11&lt;/code&gt;, triggered by a label in #596737.&lt;/p&gt;
+<?xml version="1.0" encoding="UTF-8"?><rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0"><channel><title>NixOS/nixpkgs All Pull Requests - 1.severity: security</title><link>https://github.com/NixOS/nixpkgs/pulls</link><atom:link href="http://127.0.0.1:1200/github/pull/NixOS/nixpkgs/all/1.severity:%20security" rel="self" type="application/rss+xml"></atom:link><description>NixOS/nixpkgs All Pull Requests - 1.severity: security - Powered by RSSHub</description><generator>RSSHub</generator><webMaster>contact@rsshub.app (RSSHub)</webMaster><language>en</language><lastBuildDate>Fri, 04 Dec 2026 17:19:05 GMT</lastBuildDate><ttl>5</ttl><item><title>xrdp: 0.10.6.1 -&gt; 0.10.7</title><description>&lt;p&gt;&lt;a href=&quot;https://github.com/neutrinolabs/xrdp/releases/tag/v0.10.7&quot;&gt;https://github.com/neutrinolabs/xrdp/releases/tag/v0.10.7&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;The &lt;code&gt;SessionSockDirGroup&lt;/code&gt; doesn&#39;t need to be changed anymore, since that&#39;s now the default (see also the release notes on no longer running as root).&lt;/p&gt;
+&lt;p&gt;The release notes mention the following:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Breaking change. The xrdp daemon can no longer run as root. During package installation, create the non-privileged user and group (e.g. xrdp:xrdp) to run the xrdp daemon under, or make other arrangements to achieve this&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;But we&#39;re already doing that in the nixos module for xrdp.&lt;/p&gt;
+&lt;p&gt;As always, there is also a pretty huge list of CVEs fixed in this release:
+&lt;a href=&quot;https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-gg96-2xx4-74mq&quot;&gt;CVE-2026-54667&lt;/a&gt;
+&lt;a href=&quot;https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-4c86-mwc9-88c2&quot;&gt;CVE-2026-54669&lt;/a&gt;
+&lt;a href=&quot;https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-p5ww-6v77-pvqh&quot;&gt;CVE-2026-69161&lt;/a&gt;
+&lt;a href=&quot;https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-2rr2-254h-wq23&quot;&gt;CVE-2026-69162&lt;/a&gt;
+&lt;a href=&quot;https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-475x-gj9c-8rr9&quot;&gt;CVE-2026-69163&lt;/a&gt;
+&lt;a href=&quot;https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-pqqf-8qrp-7q55&quot;&gt;CVE-2026-69164&lt;/a&gt;
+&lt;a href=&quot;https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-222r-3jqf-p7jm&quot;&gt;CVE-2026-69165&lt;/a&gt;
+&lt;a href=&quot;https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-qgj7-pvq2-f4jr&quot;&gt;CVE-2026-69166&lt;/a&gt;
+&lt;a href=&quot;https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-qrj7-vqqp-76q8&quot;&gt;CVE-2026-69167&lt;/a&gt;
+&lt;a href=&quot;https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-rpv2-9wg5-vm6h&quot;&gt;CVE-2026-69168&lt;/a&gt;
+&lt;a href=&quot;https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-hx5m-g763-j33x&quot;&gt;CVE-2026-69169&lt;/a&gt;
+&lt;a href=&quot;https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-jvvw-v2q8-8x72&quot;&gt;CVE-2026-69170&lt;/a&gt;
+&lt;a href=&quot;https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-44q6-p7g6-m5vp&quot;&gt;CVE-2026-69171&lt;/a&gt;
+&lt;a href=&quot;https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-27vx-5rpv-f5hh&quot;&gt;CVE-2026-69172&lt;/a&gt;
+&lt;a href=&quot;https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-6qcp-89fq-g9f7&quot;&gt;CVE-2026-69173&lt;/a&gt;
+&lt;a href=&quot;https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-w2q8-jr4w-8r57&quot;&gt;CVE-2026-69174&lt;/a&gt;
+&lt;a href=&quot;https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-qhpx-hf87-q668&quot;&gt;CVE-2026-69175&lt;/a&gt;
+&lt;a href=&quot;https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-7mwx-58h4-7frg&quot;&gt;CVE-2026-69176&lt;/a&gt;
+&lt;a href=&quot;https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-5284-rgfh-4w63&quot;&gt;CVE-2026-76814&lt;/a&gt;
+&lt;a href=&quot;https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-jcgj-jgwr-63hv&quot;&gt;CVE-2026-77589&lt;/a&gt;
+&lt;a href=&quot;https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-9ch4-79wr-f5c6&quot;&gt;CVE-2026-77590&lt;/a&gt;
+&lt;a href=&quot;https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-hj7c-hhmr-pvf7&quot;&gt;CVE-2026-77591&lt;/a&gt;
+&lt;a href=&quot;https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-7rgc-cjh7-g8f5&quot;&gt;CVE-2026-77592&lt;/a&gt;
+&lt;a href=&quot;https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-jhmv-jhg2-425m&quot;&gt;CVE-2026-77593&lt;/a&gt;
+&lt;a href=&quot;https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-528w-3gq5-9j2h&quot;&gt;CVE-2026-77598&lt;/a&gt;
+&lt;a href=&quot;https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-6wmm-h7jp-jm9m&quot;&gt;CVE-2026-79922&lt;/a&gt;
+&lt;a href=&quot;https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-6rm3-mrhf-fp6g&quot;&gt;CVE-2026-79923&lt;/a&gt;
+&lt;a href=&quot;https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-pg2j-23p5-p2jw&quot;&gt;CVE-2026-79924&lt;/a&gt;
+&lt;a href=&quot;https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-63fm-pw23-742x&quot;&gt;CVE-2026-79925&lt;/a&gt;
+&lt;a href=&quot;https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-88h8-6wmp-prww&quot;&gt;CVE-2026-79926&lt;/a&gt;
+&lt;a href=&quot;https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-c926-qhj2-9hm9&quot;&gt;CVE-2026-79927&lt;/a&gt;
+&lt;a href=&quot;https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-72g7-fgfh-fc89&quot;&gt;CVE-2026-79928&lt;/a&gt;
+&lt;a href=&quot;https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-cmqq-hm7w-xc5g&quot;&gt;CVE-2026-79929&lt;/a&gt;
+&lt;a href=&quot;https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-h6mf-4vxq-5vg8&quot;&gt;CVE-2026-79931&lt;/a&gt;
+&lt;a href=&quot;https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-xc97-426m-77g3&quot;&gt;CVE-2026-79932&lt;/a&gt;
+&lt;a href=&quot;https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-79jq-r7qp-8cpx&quot;&gt;CVE-2026-79933&lt;/a&gt;
+&lt;a href=&quot;https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-5w98-955w-crvj&quot;&gt;CVE-2026-79934&lt;/a&gt;
+&lt;a href=&quot;https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-hqgp-rp7m-fc96&quot;&gt;CVE-2026-79935&lt;/a&gt;
+&lt;a href=&quot;https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-cwg8-fmmx-fqx9&quot;&gt;CVE-2026-79936&lt;/a&gt;
+&lt;a href=&quot;https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-7h2h-7frr-fpwg&quot;&gt;CVE-2026-79937&lt;/a&gt;
+&lt;a href=&quot;https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-g3pg-fxr8-356p&quot;&gt;CVE-2026-81169&lt;/a&gt;
+&lt;a href=&quot;https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-8h29-j5f6-f5j2&quot;&gt;CVE-2026-81170&lt;/a&gt;
+&lt;a href=&quot;https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-m4qv-wr9r-xpjr&quot;&gt;CVE-2026-81171&lt;/a&gt;
+&lt;a href=&quot;https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-3rww-h298-82rx&quot;&gt;GHSA-3rww-h298-82rx&lt;/a&gt;
+&lt;a href=&quot;https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-4f65-7399-xj6j&quot;&gt;GHSA-4f65-7399-xj6j&lt;/a&gt;
+&lt;a href=&quot;https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-6w94-9fjm-2x39&quot;&gt;GHSA-6w94-9fjm-2x39&lt;/a&gt;
+&lt;a href=&quot;https://github.com/neutrinolabs/xrdp/security/advisories/GHSA-8cr2-vv4g-h23f&quot;&gt;GHSA-8cr2-vv4g-h23f&lt;/a&gt;&lt;/p&gt;
+&lt;!--
+^ Please summarise the changes you have done and explain why they are necessary here ^
+
+For package updates please link to a changelog or describe changes, this helps your fellow maintainers discover breaking updates.
+For new packages please briefly describe the package or provide a link to its homepage.
+--&gt;
+&lt;h2&gt;Things done&lt;/h2&gt;
+&lt;!--
+Please check what applies. Note that these are not hard requirements but merely serve as information for reviewers.
+
+Entries that cannot apply to your change may be left unchecked or removed if your summary reads better without them, for example NixOS tests when the change does not touch NixOS.
+You are welcome and encouraged to add new entries if they are relevant to your change, e.g. stdenv or specific subsystems testing instructions.
+Please keep the section headings and do not remove the template as a whole, even when nothing is checked.
+--&gt;
+&lt;ul&gt;
+&lt;li&gt;[x] Fits &lt;a href=&quot;https://github.com/NixOS/nixpkgs/blob/master/CONTRIBUTING.md&quot;&gt;CONTRIBUTING.md&lt;/a&gt;, &lt;a href=&quot;https://github.com/NixOS/nixpkgs/blob/master/pkgs/README.md&quot;&gt;pkgs/README.md&lt;/a&gt;, &lt;a href=&quot;https://github.com/NixOS/nixpkgs/blob/master/maintainers/README.md&quot;&gt;maintainers/README.md&lt;/a&gt; and other READMEs.&lt;/li&gt;
+&lt;li&gt;[x] Follows the &lt;a href=&quot;https://github.com/NixOS/nixpkgs/blob/master/CONTRIBUTING.md#automationai-policy&quot;&gt;automation/AI policy&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;Built on platform:
+&lt;ul&gt;
+&lt;li&gt;[x] x86_64-linux&lt;/li&gt;
+&lt;li&gt;[x] aarch64-linux&lt;/li&gt;
+&lt;li&gt;[ ] aarch64-darwin&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Tested, as applicable:
+&lt;ul&gt;
+&lt;li&gt;[ ] Basic functionality of all binary files, usually in &lt;code&gt;./result/bin/&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;[x] Ran &lt;code&gt;nixpkgs-review&lt;/code&gt; on this PR. See &lt;a href=&quot;https://github.com/Mic92/nixpkgs-review#usage&quot;&gt;nixpkgs-review usage&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;[ ] &lt;a href=&quot;https://github.com/NixOS/nixpkgs/blob/master/pkgs/README.md#package-tests&quot;&gt;Package tests&lt;/a&gt; at &lt;code&gt;passthru.tests&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;[ ] &lt;a href=&quot;https://nixos.org/manual/nixos/unstable/index.html#sec-nixos-tests&quot;&gt;NixOS tests&lt;/a&gt; in &lt;a href=&quot;https://github.com/NixOS/nixpkgs/blob/master/nixos/tests&quot;&gt;nixos/tests&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;[ ] Tests in &lt;a href=&quot;https://github.com/NixOS/nixpkgs/blob/master/lib/tests&quot;&gt;lib/tests&lt;/a&gt; or &lt;a href=&quot;https://github.com/NixOS/nixpkgs/blob/master/pkgs/test&quot;&gt;pkgs/test&lt;/a&gt; for functions and &quot;core&quot; functionality.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/NixOS/nixpkgs/blob/master/doc/release-notes&quot;&gt;Nixpkgs Release Notes&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;[ ] Package update: when the change is major or breaking.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/NixOS/nixpkgs/blob/master/nixos/doc/manual/release-notes&quot;&gt;NixOS Release Notes&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;[ ] Module addition: when adding a new NixOS module.&lt;/li&gt;
+&lt;li&gt;[ ] Module update: when the change is significant.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+</description><link>https://github.com/NixOS/nixpkgs/pull/597542</link><guid isPermaLink="false">https://github.com/NixOS/nixpkgs/pull/597542</guid><pubDate>Fri, 04 Dec 2026 15:24:37 GMT</pubDate><dc:creator>chvp</dc:creator></item><item><title>[Backport staging-26.05] python3Packages.django: 5.2.19 -&gt; 5.2.20, python313Packages.backports-zstd: 1.3.0 -&gt; 1.8.0</title><description>&lt;p&gt;automatic backport failed for #596675&lt;/p&gt;
+&lt;p&gt;Changelogs &lt;code&gt;python313Packages.backports-zstd&lt;/code&gt; including those for earlier versions: &lt;a href=&quot;https://github.com/rogdham/backports.zstd/blob/v1.8.0/CHANGELOG.md&quot;&gt;https://github.com/rogdham/backports.zstd/blob/v1.8.0/CHANGELOG.md&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;maybe noteworthy&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;- Remove support for CPython 3.9
+- Stop building wheels for CPython 3.13 free-threading
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Nothing else in there looks like a breaking change to me.&lt;/p&gt;
+&lt;!--
+^ Please summarise the changes you have done and explain why they are necessary here ^
+
+For package updates please link to a changelog or describe changes, this helps your fellow maintainers discover breaking updates.
+For new packages please briefly describe the package or provide a link to its homepage.
+--&gt;
+&lt;h2&gt;Things done&lt;/h2&gt;
+&lt;!--
+Please check what applies. Note that these are not hard requirements but merely serve as information for reviewers.
+
+Entries that cannot apply to your change may be left unchecked or removed if your summary reads better without them, for example NixOS tests when the change does not touch NixOS.
+You are welcome and encouraged to add new entries if they are relevant to your change, e.g. stdenv or specific subsystems testing instructions.
+Please keep the section headings and do not remove the template as a whole, even when nothing is checked.
+--&gt;
+&lt;ul&gt;
+&lt;li&gt;[x] Fits &lt;a href=&quot;https://github.com/NixOS/nixpkgs/blob/master/CONTRIBUTING.md&quot;&gt;CONTRIBUTING.md&lt;/a&gt;, &lt;a href=&quot;https://github.com/NixOS/nixpkgs/blob/master/pkgs/README.md&quot;&gt;pkgs/README.md&lt;/a&gt;, &lt;a href=&quot;https://github.com/NixOS/nixpkgs/blob/master/maintainers/README.md&quot;&gt;maintainers/README.md&lt;/a&gt; and other READMEs.&lt;/li&gt;
+&lt;li&gt;[x] Follows the &lt;a href=&quot;https://github.com/NixOS/nixpkgs/blob/master/CONTRIBUTING.md#automationai-policy&quot;&gt;automation/AI policy&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;Built on platform:
+&lt;ul&gt;
+&lt;li&gt;[x] x86_64-linux&lt;/li&gt;
+&lt;li&gt;[ ] aarch64-linux&lt;/li&gt;
+&lt;li&gt;[ ] aarch64-darwin&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Tested, as applicable:
+&lt;ul&gt;
+&lt;li&gt;[ ] Basic functionality of all binary files, usually in &lt;code&gt;./result/bin/&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;[ ] Ran &lt;code&gt;nixpkgs-review&lt;/code&gt; on this PR. See &lt;a href=&quot;https://github.com/Mic92/nixpkgs-review#usage&quot;&gt;nixpkgs-review usage&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;[ ] &lt;a href=&quot;https://github.com/NixOS/nixpkgs/blob/master/pkgs/README.md#package-tests&quot;&gt;Package tests&lt;/a&gt; at &lt;code&gt;passthru.tests&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;[ ] &lt;a href=&quot;https://nixos.org/manual/nixos/unstable/index.html#sec-nixos-tests&quot;&gt;NixOS tests&lt;/a&gt; in &lt;a href=&quot;https://github.com/NixOS/nixpkgs/blob/master/nixos/tests&quot;&gt;nixos/tests&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;[ ] Tests in &lt;a href=&quot;https://github.com/NixOS/nixpkgs/blob/master/lib/tests&quot;&gt;lib/tests&lt;/a&gt; or &lt;a href=&quot;https://github.com/NixOS/nixpkgs/blob/master/pkgs/test&quot;&gt;pkgs/test&lt;/a&gt; for functions and &quot;core&quot; functionality.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/NixOS/nixpkgs/blob/master/doc/release-notes&quot;&gt;Nixpkgs Release Notes&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;[ ] Package update: when the change is major or breaking.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/NixOS/nixpkgs/blob/master/nixos/doc/manual/release-notes&quot;&gt;NixOS Release Notes&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;[ ] Module addition: when adding a new NixOS module.&lt;/li&gt;
+&lt;li&gt;[ ] Module update: when the change is significant.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+</description><link>https://github.com/NixOS/nixpkgs/pull/597482</link><guid isPermaLink="false">https://github.com/NixOS/nixpkgs/pull/597482</guid><pubDate>Fri, 04 Dec 2026 12:34:49 GMT</pubDate><dc:creator>Noi0103</dc:creator></item><item><title>staging-next 2026-12-04 (not a full one)</title><description>&lt;p&gt;This isn&#39;t a usual staging-next.  Basically it picks &lt;a href=&quot;https://github.com/NixOS/nixpkgs/pull/592855&quot;&gt;the last &lt;code&gt;staging-next-26.11&lt;/code&gt;&lt;/a&gt;.  As 26.11 and unstable shouldn&#39;t differ by a large amount of rebuilds yet, this should be a relatively cheap way of getting many (security) fixes.&lt;/p&gt;
+&lt;h5&gt;Helpful links&lt;/h5&gt;
+&lt;ul&gt;
+&lt;li&gt;workflow docs: &lt;a href=&quot;https://github.com/NixOS/nixpkgs/blob/master/CONTRIBUTING.md#staging&quot;&gt;https://github.com/NixOS/nixpkgs/blob/master/CONTRIBUTING.md#staging&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;important jobs:
+&lt;a href=&quot;https://hydra.nixos.org/job/nixpkgs/staging-next/tested#tabs-constituents&quot;&gt;https://hydra.nixos.org/job/nixpkgs/staging-next/tested#tabs-constituents&lt;/a&gt;
+&lt;a href=&quot;https://hydra.nixos.org/job/nixos/staging-next-small/tested&quot;&gt;https://hydra.nixos.org/job/nixos/staging-next-small/tested&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;jobsets:
+&lt;a href=&quot;https://hydra.nixos.org/jobset/nixpkgs/staging-next&quot;&gt;https://hydra.nixos.org/jobset/nixpkgs/staging-next&lt;/a&gt;
+&lt;a href=&quot;https://hydra.nixos.org/jobset/nixos/staging-next-small&quot;&gt;https://hydra.nixos.org/jobset/nixos/staging-next-small&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;nix-review reports: &lt;a href=&quot;https://malob.github.io/nix-review-tools-reports/&quot;&gt;https://malob.github.io/nix-review-tools-reports/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;previous staging-next: &lt;a href=&quot;https://github.com/NixOS/nixpkgs/pull/588926#issuecomment-7094839905&quot;&gt;https://github.com/NixOS/nixpkgs/pull/588926#issuecomment-7094839905&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h5&gt;Important breakages&lt;/h5&gt;
+&lt;p&gt;&lt;em&gt;nothing so far :-)&lt;/em&gt;&lt;/p&gt;
+</description><link>https://github.com/NixOS/nixpkgs/pull/597473</link><guid isPermaLink="false">https://github.com/NixOS/nixpkgs/pull/597473</guid><pubDate>Fri, 04 Dec 2026 11:43:49 GMT</pubDate><dc:creator>vcunat</dc:creator></item><item><title>nixos/acme: introduce accountKeyType option, change default keyType to ec384</title><description>&lt;p&gt;&lt;strong&gt;account systemd service introduction + accountKeyType introduction&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;The goal of this change is to uncouple the keyType used for certificate
+creation and the one used for account creation.
+This is also the preperation for introducing a way to change the key of
+an account without changing the account id/url using the &lt;code&gt;keyChange&lt;/code&gt; API.&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;lego run&lt;/code&gt; doesn&#39;t support specifying the account key type, so we need to
+use the &lt;code&gt;lego accounts register&lt;/code&gt; tool for this.&lt;/p&gt;
+&lt;p&gt;This change simplifies the account handling generally: rather than having
+a systemd target unit which orchestrates the cert order-renew units, so
+that per account only one runs, we have a dedicated systemd serivce unit
+per account with relations to the cert order-renew units.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;keyType default change&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Let&#39;s Encrypt uses P-384 as root and intermediate certifiactes, ZeroSSL
+as the other free ACME provider also seems to support this.&lt;/p&gt;
+&lt;p&gt;It&#39;s not fully clear, but specutatively P-256 is (far) less secure than
+currently believed&lt;a href=&quot;https://words.filippo.io/nsa-advisory/&quot;&gt;^1&lt;/a&gt;&lt;a href=&quot;https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html&quot;&gt;^3&lt;/a&gt;. Moving to P-384 is also recommened by
+Let&#39;s Encrypt&lt;a href=&quot;https://letsencrypt.org/2026/12/03/crypto-algorithms&quot;&gt;^4&lt;/a&gt;. Google announced that Chrome will stop trusting CA
+keys using P-256.
+This also justifies the more slower and more CPU intensive nature of
+P-384.&lt;/p&gt;
+&lt;p&gt;This reverts the change &lt;a href=&quot;https://github.com/NixOS/nixpkgs/pull/83121&quot;&gt;https://github.com/NixOS/nixpkgs/pull/83121&lt;/a&gt; made
+content-wise.&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;There is more detailed reasoning in the commit messages.&lt;/p&gt;
+&lt;!--
+^ Please summarise the changes you have done and explain why they are necessary here ^
+
+For package updates please link to a changelog or describe changes, this helps your fellow maintainers discover breaking updates.
+For new packages please briefly describe the package or provide a link to its homepage.
+--&gt;
+&lt;h2&gt;Things done&lt;/h2&gt;
+&lt;!--
+Please check what applies. Note that these are not hard requirements but merely serve as information for reviewers.
+
+Entries that cannot apply to your change may be left unchecked or removed if your summary reads better without them, for example NixOS tests when the change does not touch NixOS.
+You are welcome and encouraged to add new entries if they are relevant to your change, e.g. stdenv or specific subsystems testing instructions.
+Please keep the section headings and do not remove the template as a whole, even when nothing is checked.
+--&gt;
+&lt;ul&gt;
+&lt;li&gt;[x] Fits &lt;a href=&quot;https://github.com/NixOS/nixpkgs/blob/master/CONTRIBUTING.md&quot;&gt;CONTRIBUTING.md&lt;/a&gt;, &lt;a href=&quot;https://github.com/NixOS/nixpkgs/blob/master/pkgs/README.md&quot;&gt;pkgs/README.md&lt;/a&gt;, &lt;a href=&quot;https://github.com/NixOS/nixpkgs/blob/master/maintainers/README.md&quot;&gt;maintainers/README.md&lt;/a&gt; and other READMEs.&lt;/li&gt;
+&lt;li&gt;[x] Follows the &lt;a href=&quot;https://github.com/NixOS/nixpkgs/blob/master/CONTRIBUTING.md#automationai-policy&quot;&gt;automation/AI policy&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;Built on platform:
+&lt;ul&gt;
+&lt;li&gt;[ ] x86_64-linux&lt;/li&gt;
+&lt;li&gt;[ ] aarch64-linux&lt;/li&gt;
+&lt;li&gt;[ ] aarch64-darwin&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Tested, as applicable:
+&lt;ul&gt;
+&lt;li&gt;[ ] Basic functionality of all binary files, usually in &lt;code&gt;./result/bin/&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;[ ] Ran &lt;code&gt;nixpkgs-review&lt;/code&gt; on this PR. See &lt;a href=&quot;https://github.com/Mic92/nixpkgs-review#usage&quot;&gt;nixpkgs-review usage&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;[ ] &lt;a href=&quot;https://github.com/NixOS/nixpkgs/blob/master/pkgs/README.md#package-tests&quot;&gt;Package tests&lt;/a&gt; at &lt;code&gt;passthru.tests&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;[x] &lt;a href=&quot;https://nixos.org/manual/nixos/unstable/index.html#sec-nixos-tests&quot;&gt;NixOS tests&lt;/a&gt; in &lt;a href=&quot;https://github.com/NixOS/nixpkgs/blob/master/nixos/tests&quot;&gt;nixos/tests&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;[ ] Tests in &lt;a href=&quot;https://github.com/NixOS/nixpkgs/blob/master/lib/tests&quot;&gt;lib/tests&lt;/a&gt; or &lt;a href=&quot;https://github.com/NixOS/nixpkgs/blob/master/pkgs/test&quot;&gt;pkgs/test&lt;/a&gt; for functions and &quot;core&quot; functionality.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/NixOS/nixpkgs/blob/master/doc/release-notes&quot;&gt;Nixpkgs Release Notes&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;[ ] Package update: when the change is major or breaking.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/NixOS/nixpkgs/blob/master/nixos/doc/manual/release-notes&quot;&gt;NixOS Release Notes&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;[ ] Module addition: when adding a new NixOS module.&lt;/li&gt;
+&lt;li&gt;[x] Module update: when the change is significant.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+</description><link>https://github.com/NixOS/nixpkgs/pull/597441</link><guid isPermaLink="false">https://github.com/NixOS/nixpkgs/pull/597441</guid><pubDate>Fri, 04 Dec 2026 09:52:22 GMT</pubDate><dc:creator>leona-ya</dc:creator></item><item><title>[Backport release-26.11] python312Packages.coconut: 3.2.0 -&gt; 3.3.1</title><description>&lt;p&gt;Bot-based backport to &lt;code&gt;release-26.11&lt;/code&gt;, triggered by a label in #596737.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Before merging, ensure that this backport is &lt;a href=&quot;https://github.com/NixOS/nixpkgs/blob/master/CONTRIBUTING.md#changes-acceptable-for-releases&quot;&gt;acceptable for the release&lt;/a&gt;.&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Even as a non-committer, if you find that it is not acceptable, leave a comment.&lt;/p&gt;
 &lt;blockquote&gt;
