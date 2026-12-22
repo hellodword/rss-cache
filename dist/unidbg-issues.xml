@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?><rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0"><channel><title>zhkl0228/unidbg Issues</title><link>https://github.com/zhkl0228/unidbg/issues</link><atom:link href="http://127.0.0.1:1200/github/issue/zhkl0228/unidbg" rel="self" type="application/rss+xml"></atom:link><description>zhkl0228/unidbg Issues - Powered by RSSHub</description><generator>RSSHub</generator><webMaster>contact@rsshub.app (RSSHub)</webMaster><language>en</language><lastBuildDate>Tue, 22 Dec 2026 06:57:45 GMT</lastBuildDate><ttl>5</ttl><item><title>callStaticObjectMethodV and callStaticJniMethodObject can not use together</title><description>&lt;p&gt;When executing the callFunction, after the callStaticObjectMethodV is hit, the callStaticJniMethodObject cannot be executed to insert the dynamic values.&lt;/p&gt;
+<?xml version="1.0" encoding="UTF-8"?><rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0"><channel><title>zhkl0228/unidbg Issues</title><link>https://github.com/zhkl0228/unidbg/issues</link><atom:link href="http://127.0.0.1:1200/github/issue/zhkl0228/unidbg" rel="self" type="application/rss+xml"></atom:link><description>zhkl0228/unidbg Issues - Powered by RSSHub</description><generator>RSSHub</generator><webMaster>contact@rsshub.app (RSSHub)</webMaster><language>en</language><lastBuildDate>Tue, 22 Dec 2026 16:04:24 GMT</lastBuildDate><ttl>5</ttl><item><title>callStaticObjectMethodV and callStaticJniMethodObject can not use together</title><description>&lt;p&gt;When executing the callFunction, after the callStaticObjectMethodV is hit, the callStaticJniMethodObject cannot be executed to insert the dynamic values.&lt;/p&gt;
 </description><link>https://github.com/zhkl0228/unidbg/issues/775</link><guid isPermaLink="false">https://github.com/zhkl0228/unidbg/issues/775</guid><pubDate>Thu, 16 Jul 2026 12:40:50 GMT</pubDate><dc:creator>zzyzzyzzy123</dc:creator></item><item><title>像 PackageManager-&gt;getPackageInfo( &quot;xxx.xx.xx&quot; , 0) 怎么让它走异常的分支呢?</title><description>&lt;p&gt;菜鸟提问,
 如题,so用 PackageManager-&amp;gt;getPackageInfo( &quot;xxx.xx.xx&quot; , 0) 检测一个不友好包信息的时候,怎么让它走异常的分支呢?   成功会给错误的值,  失败或异常会给正确的值,
 我感觉不应该直接newObject一个PackageInfo回去个unidbg,
@@ -3265,4 +3265,17 @@ at xx.main(xx.java:64)&lt;/init&gt;&lt;/init&gt;&lt;/init&gt;&lt;/init&gt;&lt;/p
 so入口        private static native String nativeSig(Context context, long j, String str, byte[] bArr);
 so入参        context=com.didi.sdk.app.DIDIApplicationWithHotPatch@43fe50d, j2=1714664877039, str=null, bArr= {} // byte[]  太长不贴了
 APK 链接   &lt;a href=&quot;https://www.wandoujia.com/apps/285799&quot;&gt;https://www.wandoujia.com/apps/285799&lt;/a&gt;&lt;/p&gt;
-</description><link>https://github.com/zhkl0228/unidbg/issues/622</link><guid isPermaLink="false">https://github.com/zhkl0228/unidbg/issues/622</guid><pubDate>Fri, 03 May 2024 04:48:56 GMT</pubDate><dc:creator>GC-666</dc:creator></item></channel></rss>
+</description><link>https://github.com/zhkl0228/unidbg/issues/622</link><guid isPermaLink="false">https://github.com/zhkl0228/unidbg/issues/622</guid><pubDate>Fri, 03 May 2024 04:48:56 GMT</pubDate><dc:creator>GC-666</dc:creator></item><item><title>dump模拟执行时候发现的错误</title><description>&lt;p&gt;[14:04:06 202] Trace Instruction [Arm64Svc     0x000210] [012300d4] 0xfffe0210: &quot;svc #0x118&quot;[14:04:06 203]  WARN [com.github.unidbg.linux.ARM64SyscallHandler] (ARM64SyscallHandler:369) - handleInterrupt intno=2, NR=-130544, svcNumber=0x118, PC=unidbg@0xfffe0214, LR=unidbg@0x7ab3d191d4, syscall=null
+com.github.unidbg.arm.backend.BackendException
+at com.github.unidbg.linux.android.dvm.DalvikVM64$25.handle(DalvikVM64.java:380)
+at com.github.unidbg.linux.ARM64SyscallHandler.hook(ARM64SyscallHandler.java:118)
+at com.github.unidbg.arm.backend.Unicorn2Backend$11.hook(Unicorn2Backend.java:343)
+at com.github.unidbg.arm.backend.unicorn.Unicorn$NewHook.onInterrupt(Unicorn.java:109)
+at com.github.unidbg.arm.backend.unicorn.Unicorn.emu_start(Native Method)
+at com.github.unidbg.arm.backend.unicorn.Unicorn.emu_start(Unicorn.java:312)
+at com.github.unidbg.arm.backend.Unicorn2Backend.emu_start(Unicorn2Backend.java:380)
+at com.github.unidbg.AbstractEmulator.emulate(AbstractEmulator.java:386)
+at com.github.unidbg.thread.Function64.run(Function64.java:39)
+at com.github.unidbg.thread.MainTask.dispatch(MainTask.java:19)
+这个什么样的错误，是调用系统号0x118没有么，，我查也对不上呀，，求帮忙解答下&lt;/p&gt;
+</description><link>https://github.com/zhkl0228/unidbg/issues/620</link><guid isPermaLink="false">https://github.com/zhkl0228/unidbg/issues/620</guid><pubDate>Wed, 24 Apr 2024 06:07:50 GMT</pubDate><dc:creator>gtict112</dc:creator></item></channel></rss>
